@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "197170088392",
+    "project_id": "meshlink-741b6",
+    "storage_bucket": "meshlink-741b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197170088392:android:4dfe49bc6b59404bfa18fd",
+        "android_client_info": {
+          "package_name": "com.example.mesh_link"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "197170088392-behd73mt2ame8ofuec8j0p41dgv53so4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZIDjLDgg_-2W9VL5NEreEuEwUEXqFqpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "197170088392-behd73mt2ame8ofuec8j0p41dgv53so4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "197170088392-framsd10qvs6lnu1v4rnjkj3f9utmt9s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.meshLink"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
